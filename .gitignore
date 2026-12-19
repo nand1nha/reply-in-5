@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+eval_results*.json
+.cache/

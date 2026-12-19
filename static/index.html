@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand Inbox · Reply in 5 minutes</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1f; --muted: #6b6b70; --line: #e4e2dc;
+    --accent: #2f5d50; --high: #b3261e; --med: #a06100; --low: #5f6b66;
+    --accept: #1f7a4d; --negotiate: #a06100; --ask: #2b5fa8; --decline: #6b6b70; --flag: #b3261e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  header { display: flex; align-items: center; gap: 16px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  header h1 { font-size: 16px; margin: 0; }
+  header .sub { color: var(--muted); }
+  header .spacer { flex: 1; }
+  .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; border: 1px solid var(--line); background: #fff; white-space: nowrap; }
+  main { display: grid; grid-template-columns: 380px 1fr; height: calc(100vh - 53px); }
+  #list { overflow-y: auto; border-right: 1px solid var(--line); background: var(--panel); }
+  .filters { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--panel); z-index: 1; }
+  .filters button { font: inherit; font-size: 12px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+  .filters button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .row { padding: 10px 14px; border-bottom: 1px solid var(--line); cursor: pointer; display: grid; grid-template-columns: 10px 1fr auto; gap: 4px 10px; }
+  .row:hover { background: #faf9f6; }
+  .row.sel { background: #eef3f1; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 6px; }
+  .dot.high { background: var(--high); } .dot.medium { background: var(--med); } .dot.low { background: var(--low); }
+  .row .from { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row .subj { grid-column: 2 / 4; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .act { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; padding: 2px 7px; border-radius: 4px; color: #fff; }
+  .act.accept { background: var(--accept); } .act.negotiate { background: var(--negotiate); } .act.ask_for_info { background: var(--ask); }
+  .act.decline { background: var(--decline); } .act.ignore_and_flag { background: var(--flag); }
+  #detail { overflow-y: auto; padding: 20px 28px 40px; }
+  .empty { color: var(--muted); margin-top: 80px; text-align: center; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin-bottom: 16px; }
+  .card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0 0 10px; }
+  .email-head { display: flex; justify-content: space-between; gap: 12px; }
+  .email-head .subject { font-size: 18px; font-weight: 600; }
+  .email-body { white-space: pre-wrap; margin-top: 10px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+  .kv .k { font-size: 12px; color: var(--muted); }
+  .kv .v { font-weight: 600; }
+  ul { margin: 4px 0 0; padding-left: 18px; }
+  .flag { color: var(--flag); font-weight: 600; }
+  table.quote { border-collapse: collapse; margin-top: 6px; }
+  table.quote td { padding: 2px 14px 2px 0; font-variant-numeric: tabular-nums; }
+  table.quote tr.total td { border-top: 1px solid var(--line); font-weight: 600; }
+  textarea { width: 100%; min-height: 260px; font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 12px; border: 1px solid var(--line); border-radius: 8px; resize: vertical; }
+  .actions { display: flex; gap: 8px; margin-top: 10px; align-items: center; }
+  .btn { font: inherit; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--ink); background: var(--ink); color: #fff; cursor: pointer; }
+  .btn.ghost { background: #fff; color: var(--ink); border-color: var(--line); }
+  .muted { color: var(--muted); }
+  .match { font-size: 12px; }
+  .ok { color: var(--accept); } .bad { color: var(--high); }
+  details summary { cursor: pointer; color: var(--muted); }
+  #compose { display: none; }
+  #compose input, #compose textarea { width: 100%; margin-bottom: 8px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Brand Inbox</h1>
+  <span class="sub" id="creator"></span>
+  <span class="spacer"></span>
+  <span class="pill" id="stats"></span>
+  <span class="pill" id="mode"></span>
+  <button class="btn ghost" id="newBtn">Paste an email</button>
+</header>
+<main>
+  <section id="list"><div class="filters" id="filters"></div><div id="rows"></div></section>
+  <section id="detail">
+    <div class="card" id="compose">
+      <h2>Triage any email</h2>
+      <input id="cFrom" placeholder="Sender name (e.g. Ana Silva)">
+      <input id="cSubject" placeholder="Subject">
+      <textarea id="cBody" placeholder="Paste the email body"></textarea>
+      <div class="actions"><button class="btn" id="cGo">Triage</button></div>
+    </div>
+    <div id="view"><p class="empty">Select an email to see the triage and draft reply.</p></div>
+  </section>
+</main>
+<script>
+const ACTION = { accept: "Accept", negotiate: "Negotiate", ask_for_info: "Ask for info", decline: "Decline", ignore_and_flag: "Flag" };
+const CAT = { paid_partnership: "Paid", gifting_only: "Gifting", affiliate_offer: "Affiliate", media_kit_request: "Media kit",
+              follow_up: "Follow-up", low_budget: "Low budget", off_brand: "Off-brand", scam_or_phishing: "Scam" };
+const PRI = { high: 0, medium: 1, low: 2 };
+let DATA = [], filter = "all", selected = null, ENGINE = "rules";
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const money = (v) => v == null ? "—" : "$" + v.toLocaleString("en-US");
+
+async function load() {
+  const r = await fetch("/api/emails").then((x) => x.json());
+  DATA = r.emails;
+  $("#creator").textContent = "for " + r.creator;
+  ENGINE = r.engine; $("#mode").textContent = "Engine: " + r.engine;
+  showProgress(r.progress);
+  renderFilters(); renderList();
+  if (r.progress && r.progress.running) setTimeout(refresh, 3000);
+  if (location.hash) open(location.hash.slice(1));
+}
+
+function showProgress(p) {
+  if (!p || !p.total) return;
+  $("#mode").textContent = "Engine: " + ENGINE + (p.running ? ` · processing inbox ${p.done}/${p.total}` : ` · ${p.done}/${p.total} processed`);
+}
+
+async function refresh() {
+  const r = await fetch("/api/emails").then((x) => x.json());
+  for (const row of r.emails) {
+    const d = DATA.find((x) => x.email.id === row.email.id);
+    if (d && row.refined && !d.refined) {
+      d.triage = row.triage; d.refined = true;
+      if (selected === d.email.id && !inflight) render(d.email, d.triage, d.expected, false);
+    }
+  }
+  showProgress(r.progress); renderFilters(); renderList();
+  if (r.progress.running) setTimeout(refresh, 3000);
+}
+
+function renderFilters() {
+  const counts = {};
+  DATA.forEach((d) => counts[d.triage.recommended_action] = (counts[d.triage.recommended_action] || 0) + 1);
+  const keys = ["all", ...Object.keys(ACTION).filter((k) => counts[k])];
+  $("#filters").innerHTML = keys.map((k) =>
+    `<button data-k="${k}" class="${k === filter ? "on" : ""}">${k === "all" ? "All " + DATA.length : ACTION[k] + " " + counts[k]}</button>`).join("");
+  $("#filters").querySelectorAll("button").forEach((b) => b.onclick = () => { filter = b.dataset.k; renderFilters(); renderList(); });
+  const high = DATA.filter((d) => d.triage.priority === "high" && d.triage.recommended_action !== "ignore_and_flag").length;
+  $("#stats").textContent = `${high} high-priority deals`;
+}
+
+function renderList() {
+  const rows = DATA.filter((d) => filter === "all" || d.triage.recommended_action === filter)
+    .sort((a, b) => PRI[a.triage.priority] - PRI[b.triage.priority]);
+  $("#rows").innerHTML = rows.map((d) => `
+    <div class="row ${d.email.id === selected ? "sel" : ""}" data-id="${d.email.id}">
+      <span class="dot ${d.triage.priority}" title="${d.triage.priority} priority"></span>
+      <span class="from">${esc(d.email.brand)} <span class="muted" style="font-weight:400">· ${CAT[d.triage.category]}</span></span>
+      <span class="act ${d.triage.recommended_action}">${ACTION[d.triage.recommended_action]}</span>
+      <span class="subj">${d.refined || ENGINE.startsWith("rules") ? "" : "⏳ "}${esc(d.email.subject)}${d.triage.budget_usd ? " · " + money(d.triage.budget_usd) : ""}</span>
+    </div>`).join("");
+  $("#rows").querySelectorAll(".row").forEach((el) => el.onclick = () => open(el.dataset.id));
+}
+
+let inflight = null, ticker = null;
+async function open(id) {
+  selected = id; history.replaceState(null, "", "#" + id); renderList(); $("#compose").style.display = "none";
+  const d = DATA.find((x) => x.email.id === id);
+  if (inflight) inflight.abort();               // stop waiting for the email you left
+  clearInterval(ticker);
+  if (d.refined || ENGINE.startsWith("rules")) { render(d.email, d.triage, d.expected, false); return; }
+  render(d.email, d.triage, d.expected, true);
+  const ctrl = new AbortController(); inflight = ctrl;
+  const t0 = Date.now();
+  ticker = setInterval(() => { const el = $("#wait"); if (el) el.textContent = `${ENGINE} is reading… ${Math.round((Date.now() - t0) / 1000)}s`; }, 500);
+  try {
+    const r = await fetch("/api/triage", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id }), signal: ctrl.signal });
+    const t = await r.json();
+    d.triage = t; d.refined = true;
+    if (selected === id) render(d.email, t, d.expected, false);
+    renderFilters(); renderList();
+  } catch (e) {
+    if (e.name !== "AbortError" && selected === id) { const el = $("#wait"); if (el) el.textContent = "Request failed: " + e.message + " (showing rules result)"; }
+  } finally {
+    if (inflight === ctrl) { inflight = null; clearInterval(ticker); }
+  }
+}
+
+function render(email, t, expected, loading) {
+  const q = t.quote || { lines: [], total: 0 };
+  const quote = q.lines.length ? `<table class="quote">${q.lines.map((l) => `<tr><td>${esc(l.label)}</td><td>${money(l.amount)}</td></tr>`).join("")}
+      <tr class="total"><td>Rate card total</td><td>${money(q.total)}</td></tr>
+      <tr><td>Offered</td><td>${money(t.budget_usd)}</td></tr></table>` : `<span class="muted">No priced deliverables</span>`;
+  const counter = t.counter_offer ? `<div style="margin-top:8px">Counter-offer that fits the budget: <b>${esc(t.counter_offer.items.join(" + "))}</b> (${money(t.counter_offer.total)})</div>` : "";
+  let match = "";
+  if (expected) {
+    const f = ["category", "priority", "recommended_action", "budget_usd", "deadline"];
+    match = `<details><summary class="match">Compare with expected label</summary><div class="grid" style="margin-top:8px">` + f.map((k) => {
+      const ok = JSON.stringify(expected[k]) === JSON.stringify(t[k]);
+      return `<div class="kv"><div class="k">${k}</div><div class="v ${ok ? "ok" : "bad"}">${ok ? "✓" : "✗"} ${esc(expected[k] ?? "—")}</div></div>`;
+    }).join("") + `</div>${expected.ideal_reply ? `<p class="k muted">Ideal reply</p><div class="email-body">${esc(expected.ideal_reply)}</div>` : ""}</details>`;
+  }
+  $("#view").innerHTML = `
+    <div class="card">
+      <div class="email-head"><div><div class="subject">${esc(email.subject)}</div>
+        <div class="muted">${esc(email.from_name)} &lt;${esc(email.from_email)}&gt; · ${esc(email.brand)}</div></div>
+        <div><span class="act ${t.recommended_action}">${ACTION[t.recommended_action]}</span></div></div>
+      <div class="email-body">${esc(email.body)}</div>
+    </div>
+    <div class="card">
+      <h2>Triage ${loading ? `<span class="muted" style="text-transform:none" id="wait">${esc(ENGINE)} is reading…</span>` : `<span class="muted" style="text-transform:none">· ${esc(t.sources.understanding)}, ${t.latency_ms} ms</span>`}</h2>
+      <div class="grid">
+        <div class="kv"><div class="k">Category</div><div class="v">${CAT[t.category]}</div></div>
+        <div class="kv"><div class="k">Priority</div><div class="v">${t.priority}</div></div>
+        <div class="kv"><div class="k">Budget</div><div class="v">${money(t.budget_usd)}</div></div>
+        <div class="kv"><div class="k">Deadline</div><div class="v">${esc(t.deadline || "—")}</div></div>
+        <div class="kv"><div class="k">Deliverables</div><div class="v">${esc(t.deliverables.join(", ") || "—")}</div></div>
+      </div>
+      <div style="margin-top:12px"><span class="k muted">Why:</span> ${esc(t.reasons.join("; "))}</div>
+      ${(t.warnings || []).length ? `<div class="flag" style="margin-top:6px;color:var(--med)">${esc(t.warnings.join("; "))}</div>` : ""}
+      ${t.red_flags.length ? `<div class="flag" style="margin-top:6px">⚠ ${esc(t.red_flags.join("; "))}</div>` : ""}
+      ${t.missing_info.length ? `<div style="margin-top:8px"><span class="k muted">Still missing:</span><ul>${t.missing_info.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>` : ""}
+      <div style="margin-top:10px">${quote}${counter}</div>
+    </div>
+    <div class="card">
+      <h2>Draft reply <span class="muted" style="text-transform:none">· ${loading ? "…" : esc(t.sources.draft)}</span></h2>
+      ${t.recommended_action === "ignore_and_flag" ? `<p class="flag">Don't reply and don't click any link. Report the sender as phishing.</p>` :
+        `<textarea id="draft">${esc(t.draft_reply)}</textarea>
+         <div class="actions"><button class="btn" id="copy">Copy reply</button><span class="muted" id="copied"></span></div>`}
+    </div>
+    ${match}`;
+  const c = $("#copy");
+  if (c) c.onclick = async () => { await navigator.clipboard.writeText($("#draft").value); $("#copied").textContent = "Copied"; };
+}
+
+$("#newBtn").onclick = () => { selected = null; renderList(); $("#compose").style.display = "block"; $("#view").innerHTML = ""; };
+$("#cGo").onclick = async () => {
+  if (inflight) inflight.abort();
+  const email = { id: "custom", from_name: $("#cFrom").value, from_email: "", brand: "", subject: $("#cSubject").value, body: $("#cBody").value };
+  $("#view").innerHTML = `<p class="empty">Triaging…</p>`;
+  const t = await fetch("/api/triage", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(email) }).then((x) => x.json());
+  render(email, t, null, false);
+};
+load();
+</script>
+</body>
+</html>

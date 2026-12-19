@@ -1,0 +1,35 @@
+{
+  "name": "Lia Moraes",
+  "note": "Fictional creator. All data in this repo is synthetic.",
+  "niche": ["fitness", "wellness", "healthy food", "active lifestyle"],
+  "audience": "Fitness-focused audience, mostly 20-35, Instagram + TikTok",
+  "currency": "USD",
+  "rate_card": {
+    "reel": 1200,
+    "tiktok": 900,
+    "story": 400,
+    "youtube": 2500
+  },
+  "rate_card_notes": "A 'story' price covers one Story or one Story set (3-5 frames).",
+  "minimum_deal_usd": 500,
+  "high_priority_budget_usd": 2000,
+  "blocked_categories": [
+    "crypto / trading / investment schemes",
+    "gambling / sports betting",
+    "alcohol",
+    "tobacco / vaping",
+    "detox teas / diet pills / fat burners"
+  ],
+  "policies": [
+    "Featuring a product on my channels is a paid partnership; gifting-only is welcome for personal use with no posting obligation.",
+    "Affiliate offers are considered case by case once product price, commission and materials are clear.",
+    "Exclusivity and usage rights beyond 30 days are priced separately.",
+    "Never click login or verification links received by email."
+  ],
+  "tone": {
+    "style": "Warm, direct and transparent. Thanks the sender, states numbers clearly, offers concrete options, stays flexible.",
+    "greeting": "Hi {first_name},",
+    "signoff": "Best,\nLia",
+    "avoid": ["emojis in business emails", "over-apologizing", "vague promises", "inventing prices not in the rate card"]
+  }
+}

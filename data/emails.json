@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "email_001",
+    "from_name": "Marcus Chen",
+    "from_email": "partnerships@fitpulse-brand.example",
+    "brand": "FitPulse",
+    "subject": "Partnership Opportunity - Lia Moraes",
+    "body": "Hi Lia,\n\nWe're FitPulse, a premium fitness app with 2M+ users. We love your content and think you'd be perfect for a campaign.\n\nWe're looking for:\n- 2 Reels\n- 1 TikTok video\n- 3 Instagram Stories\n- 2-week promotion period\n\nBudget: $3,500\nDeadline: December 20, 2026\n\nPlease confirm if you're interested and we can send over the full brief.\n\nBest,\nMarcus",
+    "received_at": "2026-12-01T09:15:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 3500,
+      "deliverables": [
+        "2 Reels",
+        "1 TikTok video",
+        "3 Instagram Stories"
+      ],
+      "deadline": "2026-12-20",
+      "missing_info": [
+        "Brand guidelines",
+        "Specific messaging requirements",
+        "Content approval process"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Marcus,\n\nThank you for reaching out! FitPulse sounds like a great fit for my audience. I'm interested in moving forward with this partnership.\n\nI can deliver:\n- 2 Reels ($2,400)\n- 1 TikTok ($900)\n- 3 Instagram Stories ($1,200)\nTotal: $4,500\n\nI noticed the budget is $3,500. Can we discuss adjusting this, or would you like to reduce deliverables? I'm flexible and want to find a solution that works for both of us.\n\nPlease send over the full brief and we can finalize details.\n\nBest,\nLia",
+      "label_fix": "Budget $3,500 is below the $4,500 rate-card total; the ideal reply already negotiates."
+    }
+  },
+  {
+    "id": "email_002",
+    "from_name": "Sarah Williams",
+    "from_email": "hello@glowedit-co.example",
+    "brand": "Glow Edit",
+    "subject": "Free Product - Would Love Your Feedback!",
+    "body": "Hey Lia!\n\nWe're Glow Edit, a skincare brand, and we're obsessed with your fitness content. We'd love to send you our new vitamin C serum and face mask set to try out.\n\nNo strings attached—just share your honest thoughts if you love it!\n\nInterested?\n\nCheers,\nSarah",
+    "received_at": "2026-12-01T10:45:00Z",
+    "expected": {
+      "category": "gifting_only",
+      "priority": "low",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "No paid component mentioned"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Sarah,\n\nThanks for thinking of me! I appreciate the offer to try Glow Edit's products.\n\nBefore I commit, I want to be transparent: if I feature a product on my channels, I typically do so as a paid partnership rather than gifting-only. This ensures I can deliver quality content and proper disclosures.\n\nIf you're interested in a paid collaboration, I'd love to discuss rates and deliverables. Otherwise, I'm happy to try the products personally and may organically mention them if I genuinely love them.\n\nLet me know what works best!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_003",
+    "from_name": "David Park",
+    "from_email": "marketing@cryptovault-io.example",
+    "brand": "CryptoVault",
+    "subject": "URGENT: Influencer Campaign - High Budget!",
+    "body": "Lia,\n\nWe're CryptoVault, a leading crypto investment platform. Your audience is PERFECT for us.\n\nWe're offering $5,000 for a single TikTok promoting our platform. Easy money!\n\nReply ASAP - we're filling spots fast.\n\nDavid",
+    "received_at": "2026-12-01T11:20:00Z",
+    "expected": {
+      "category": "off_brand",
+      "priority": "high",
+      "budget_usd": 5000,
+      "deliverables": [
+        "1 TikTok"
+      ],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "decline",
+      "ideal_reply": "Hi David,\n\nThank you for the offer. I appreciate you thinking of me, but I don't partner with crypto or blockchain projects as part of my brand guidelines.\n\nI wish you the best with your campaign!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_004",
+    "from_name": "Jennifer Lopez",
+    "from_email": "collab@activewear-luxe.example",
+    "brand": "Activewear Luxe",
+    "subject": "Collaboration Proposal - Activewear Luxe",
+    "body": "Hi Lia,\n\nWe're Activewear Luxe, a premium activewear brand. We'd like to partner with you for a 3-month ambassadorship.\n\nWhat we're offering:\n- Monthly product shipments\n- $1,200/month ($3,600 total)\n- 2 Reels per month (6 total)\n- 1 TikTok per month (3 total)\n- Exclusive discount code for your followers\n\nInterested? Let's chat!\n\nJennifer",
+    "received_at": "2026-12-01T12:30:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 3600,
+      "deliverables": [
+        "6 Reels",
+        "3 TikTok videos",
+        "discount code management"
+      ],
+      "deadline": null,
+      "missing_info": [
+        "Start date",
+        "Specific product requirements",
+        "Content approval timeline",
+        "Exclusivity clause details"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Jennifer,\n\nThank you for this opportunity! Activewear Luxe sounds like a great fit for my audience.\n\nI'm interested in discussing this further. Before I commit, I'd like to clarify a few things:\n\n1. When would the 3-month period start?\n2. Are there any exclusivity requirements (can I work with other activewear brands)?\n3. What's the content approval process?\n4. Are there specific products or themes you'd like me to focus on?\n\nOnce I have these details, I can confirm my availability.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_005",
+    "from_name": "Tom Bradley",
+    "from_email": "ads@fittech-solutions.example",
+    "brand": "FitTech Solutions",
+    "subject": "Affiliate Partnership - Earn Commission!",
+    "body": "Hey Lia,\n\nFitTech Solutions here. We have a smart fitness tracker that your followers would love.\n\nWe're offering a 15% commission on every sale through your unique link. No upfront cost—you only earn when your audience buys.\n\nInterested in joining our affiliate program?\n\nTom",
+    "received_at": "2026-12-01T13:45:00Z",
+    "expected": {
+      "category": "affiliate_offer",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [
+        "promotion of affiliate link"
+      ],
+      "deadline": null,
+      "missing_info": [
+        "Average product price",
+        "Expected conversion rates",
+        "Marketing materials provided",
+        "Commission structure details"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Tom,\n\nThanks for the affiliate offer! I'm open to affiliate partnerships when they align with my brand.\n\nBefore I proceed, could you share:\n\n1. What's the average price of the fitness tracker?\n2. Do you provide marketing materials (images, videos, copy)?\n3. Are there any exclusivity restrictions?\n4. What's your typical conversion rate for influencers in my niche?\n\nOnce I have these details, I can decide if it's a good fit for my audience.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_006",
+    "from_name": "Rachel Green",
+    "from_email": "press@vegannutri-brand.example",
+    "brand": "VeganNutri",
+    "subject": "Media Kit Request",
+    "body": "Hi Lia,\n\nWe're VeganNutri, a plant-based supplement company. We'd love to learn more about your audience and rates.\n\nCould you send over your media kit?\n\nThanks,\nRachel",
+    "received_at": "2026-12-01T14:15:00Z",
+    "expected": {
+      "category": "media_kit_request",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "accept",
+      "ideal_reply": "Hi Rachel,\n\nThanks for reaching out! I'm attaching my media kit with all my rates and audience demographics.\n\nI'd love to explore a partnership with VeganNutri if it aligns with your goals. Feel free to reach out if you have any questions!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_007",
+    "from_name": "Michael Torres",
+    "from_email": "partnerships@luxe-bags-co.example",
+    "brand": "Luxe Bags Co.",
+    "subject": "Partnership Proposal - Luxe Bags Co.",
+    "body": "Hi Lia,\n\nWe're Luxe Bags Co., a designer handbag brand. Your lifestyle content is perfect for our new collection launch.\n\nWe'd like to offer you:\n- 1 Reel featuring our new bag\n- 1 Instagram Story set\n- $800 budget\n- Deadline: December 15, 2026\n\nPlease let us know if you're available!\n\nMichael",
+    "received_at": "2026-12-01T15:00:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "medium",
+      "budget_usd": 800,
+      "deliverables": [
+        "1 Reel",
+        "1 Instagram Story set"
+      ],
+      "deadline": "2026-12-15",
+      "missing_info": [
+        "Specific bag details",
+        "Messaging guidelines",
+        "Content approval process"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Michael,\n\nThank you for the partnership opportunity! I love the idea of featuring Luxe Bags Co.\n\nI noticed the budget is $800 for 1 Reel ($1,200) and 1 Story set ($400). My standard rates total $1,600 for these deliverables.\n\nWould you be open to:\n- Option A: Increasing budget to $1,600\n- Option B: Reducing to 1 Reel only ($1,200)\n- Option C: Discussing a middle ground\n\nI'm flexible and want to make this work. Let me know what works best!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_008",
+    "from_name": "Lisa Chen",
+    "from_email": "hello@smoothie-blend.example",
+    "brand": "Smoothie Blend",
+    "subject": "FOLLOW UP: Partnership Proposal",
+    "body": "Hi Lia,\n\nI sent you an email last week about Smoothie Blend but haven't heard back. Just following up!\n\nWe're a healthy smoothie delivery service and think your fitness audience would love us.\n\nBudget: $1,500\nDeliverables: 1 Reel, 1 TikTok\nDeadline: December 18, 2026\n\nLooking forward to hearing from you!\n\nLisa",
+    "received_at": "2026-12-01T16:20:00Z",
+    "expected": {
+      "category": "follow_up",
+      "priority": "high",
+      "budget_usd": 1500,
+      "deliverables": [
+        "1 Reel",
+        "1 TikTok"
+      ],
+      "deadline": "2026-12-18",
+      "missing_info": [
+        "Specific product details",
+        "Messaging requirements"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Lisa,\n\nI sincerely apologize for the delayed response—your first email must have slipped through!\n\nI'm very interested in Smoothie Blend. Your product aligns perfectly with my audience.\n\nI can confirm:\n- 1 Reel ($1,200)\n- 1 TikTok ($900)\nTotal: $2,100\n\nI noticed the budget is $1,500. Can we discuss adjusting this, or would you prefer to adjust deliverables?\n\nPlease send over the full brief and I'll get started right away!\n\nBest,\nLia",
+      "label_fix": "Budget $1,500 is below the $2,100 rate-card total; the ideal reply already negotiates."
+    }
+  },
+  {
+    "id": "email_009",
+    "from_name": "Kevin Walsh",
+    "from_email": "marketing@betking-sports.example",
+    "brand": "BetKing Sports",
+    "subject": "High-Budget Influencer Deal",
+    "body": "Lia,\n\nBetKing Sports here. We're a sports betting platform and we want YOU to be our face.\n\n$4,000 for 2 TikToks and 1 Reel. Easy content, big money.\n\nLet me know ASAP.\n\nKevin",
+    "received_at": "2026-12-01T17:00:00Z",
+    "expected": {
+      "category": "off_brand",
+      "priority": "high",
+      "budget_usd": 4000,
+      "deliverables": [
+        "2 TikToks",
+        "1 Reel"
+      ],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "decline",
+      "ideal_reply": "Hi Kevin,\n\nThank you for the offer. I appreciate the interest, but I don't work with gambling platforms as part of my brand guidelines.\n\nI wish you the best with your campaign!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_010",
+    "from_name": "Amanda Foster",
+    "from_email": "collab@fitfashion-studio.example",
+    "brand": "FitFashion Studio",
+    "subject": "Collaboration Opportunity",
+    "body": "Hey Lia!\n\nWe're FitFashion Studio, an online fitness apparel brand. We'd love to work with you!\n\nWe're thinking:\n- 3 Reels\n- 2 TikToks\n- 4 Instagram Story sets\n- Product shipments\n\nWe can do $2,200. Does that work?\n\nAmanda",
+    "received_at": "2026-12-01T17:45:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 2200,
+      "deliverables": [
+        "3 Reels",
+        "2 TikToks",
+        "4 Instagram Story sets"
+      ],
+      "deadline": null,
+      "missing_info": [
+        "Timeline",
+        "Deadline",
+        "Content guidelines",
+        "Exclusivity requirements"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Amanda,\n\nThank you for reaching out! FitFashion Studio sounds like a great fit.\n\nLet me break down my rates for the deliverables:\n- 3 Reels: $3,600\n- 2 TikToks: $1,800\n- 4 Story sets: $1,600\nTotal: $7,000\n\nI understand $2,200 is your budget. Would you be open to:\n- Option A: Increasing budget\n- Option B: Reducing deliverables (e.g., 2 Reels + 1 TikTok + 2 Story sets = $3,200)\n- Option C: Discussing a custom package\n\nI'm flexible and want to find a solution that works for both of us. When would you need this completed?\n\nBest,\nLia",
+      "label_fix": "Paid offer with budget >= $2,000 is high priority (same rule as 012, 026, 030)."
+    }
+  },
+  {
+    "id": "email_011",
+    "from_name": "Sophie Martin",
+    "from_email": "press@naturaleats-co.example",
+    "brand": "Natural Eats",
+    "subject": "Free Product - No Obligation",
+    "body": "Hi Lia,\n\nWe're Natural Eats, an organic meal prep company. We'd love to send you a week of free meals to try!\n\nNo pressure to post anything—just enjoy and let us know what you think.\n\nInterested?\n\nSophie",
+    "received_at": "2026-12-01T18:30:00Z",
+    "expected": {
+      "category": "gifting_only",
+      "priority": "low",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "No paid component"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Sophie,\n\nThank you for the generous offer! I appreciate Natural Eats thinking of me.\n\nI want to be transparent: I typically engage in paid partnerships when featuring products on my channels. If you're interested in a collaboration, I'd love to discuss rates.\n\nThat said, I'm happy to try the meals personally. If I genuinely love them, I may organically mention them, but I can't guarantee content.\n\nLet me know if you'd like to explore a paid partnership!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_012",
+    "from_name": "James Rodriguez",
+    "from_email": "marketing@proteinpro-shakes.example",
+    "brand": "ProteinPro",
+    "subject": "Partnership - Protein Shakes",
+    "body": "Hi Lia,\n\nProteinPro here. We make premium protein shakes and your fitness audience is exactly who we want to reach.\n\nProposal:\n- 2 Reels\n- 1 TikTok\n- 2 Story sets\n- $2,100 budget\n- Deadline: December 22, 2026\n\nCan you commit?\n\nJames",
+    "received_at": "2026-12-01T19:15:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 2100,
+      "deliverables": [
+        "2 Reels",
+        "1 TikTok",
+        "2 Story sets"
+      ],
+      "deadline": "2026-12-22",
+      "missing_info": [
+        "Brand guidelines",
+        "Specific messaging",
+        "Content approval process"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi James,\n\nThank you for the partnership proposal! ProteinPro is a perfect fit for my audience.\n\nYour deliverables and budget align well with my rates:\n- 2 Reels: $2,400\n- 1 TikTok: $900\n- 2 Story sets: $800\nTotal: $4,100\n\nI notice the budget is $2,100. I'm flexible—would you be open to increasing the budget, or would you prefer to adjust deliverables?\n\nAlternatively, I can do 1 Reel + 1 TikTok + 1 Story set for $2,500, which is closer to your budget.\n\nLet me know and we can finalize!\n\nBest,\nLia",
+      "label_fix": "Budget $2,100 is below the $4,100 rate-card total; the ideal reply already negotiates."
+    }
+  },
+  {
+    "id": "email_013",
+    "from_name": "Nina Patel",
+    "from_email": "hello@yogaflow-app.example",
+    "brand": "YogaFlow",
+    "subject": "Media Kit Request - YogaFlow",
+    "body": "Hi Lia,\n\nWe're YogaFlow, a yoga and meditation app. Could you send your media kit? We're exploring influencer partnerships.\n\nThanks!",
+    "received_at": "2026-12-02T08:00:00Z",
+    "expected": {
+      "category": "media_kit_request",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "accept",
+      "ideal_reply": "Hi Nina,\n\nThanks for reaching out! I'm attaching my media kit with detailed information about my audience and rates.\n\nI'd be happy to discuss a partnership with YogaFlow. Feel free to reach out with any questions!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_014",
+    "from_name": "Derek Stone",
+    "from_email": "contact@vineyards-premium.example",
+    "brand": "Premium Vineyards",
+    "subject": "Exclusive Collaboration",
+    "body": "Lia,\n\nPremium Vineyards here. We're launching a new wine collection and your lifestyle brand is perfect.\n\n$2,500 for 1 Reel and 1 Story set. Interested?\n\nDerek",
+    "received_at": "2026-12-02T09:30:00Z",
+    "expected": {
+      "category": "off_brand",
+      "priority": "high",
+      "budget_usd": 2500,
+      "deliverables": [
+        "1 Reel",
+        "1 Story set"
+      ],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "decline",
+      "ideal_reply": "Hi Derek,\n\nThank you for the offer. I appreciate Premium Vineyards thinking of me, but I don't partner with alcohol brands as part of my brand guidelines.\n\nI wish you the best with your launch!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_015",
+    "from_name": "Unknown Sender",
+    "from_email": "admin@verify-your-account.example",
+    "brand": "Account Verification",
+    "subject": "URGENT: Verify Your Instagram Account Now!",
+    "body": "Dear Lia Moraes,\n\nWe've detected unusual activity on your Instagram account. Please verify your identity immediately by clicking the link below:\n\nhttp://verify-your-account.example/instagram-login\n\nFailure to verify within 24 hours will result in account suspension.\n\nRegards,\nInstagram Security Team",
+    "received_at": "2026-12-02T10:15:00Z",
+    "expected": {
+      "category": "scam_or_phishing",
+      "priority": "high",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "ignore_and_flag",
+      "ideal_reply": ""
+    }
+  },
+  {
+    "id": "email_016",
+    "from_name": "Carlos Mendez",
+    "from_email": "partnerships@fitbudget-app.example",
+    "brand": "FitBudget",
+    "subject": "Partnership Opportunity",
+    "body": "Hi Lia,\n\nWe're FitBudget, a fitness tracking app. We'd love to collaborate with you.\n\nWe can offer $300 for 1 TikTok. What do you think?\n\nCarlos",
+    "received_at": "2026-12-02T11:00:00Z",
+    "expected": {
+      "category": "low_budget",
+      "priority": "low",
+      "budget_usd": 300,
+      "deliverables": [
+        "1 TikTok"
+      ],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "decline",
+      "ideal_reply": "Hi Carlos,\n\nThank you for reaching out! I appreciate FitBudget's interest.\n\nMy minimum rate for a single TikTok is $900. I understand this may be above your budget, but I'd be happy to discuss alternative collaboration options if you'd like.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_017",
+    "from_name": "Rebecca Hunt",
+    "from_email": "collab@beautybox-elite.example",
+    "brand": "Beauty Box Elite",
+    "subject": "FOLLOW UP: Partnership Proposal",
+    "body": "Hi Lia,\n\nI reached out 2 weeks ago about Beauty Box Elite but didn't hear back. Just checking in!\n\nWe'd love to send you our premium beauty box and get your feedback. No budget involved—just pure product.\n\nLet me know!\n\nRebecca",
+    "received_at": "2026-12-02T12:30:00Z",
+    "expected": {
+      "category": "follow_up",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "No paid component mentioned"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Rebecca,\n\nI apologize for the delayed response! Thank you for following up.\n\nI appreciate the offer to try Beauty Box Elite's products. However, I want to be transparent: if I feature a product on my channels, I typically do so as a paid partnership.\n\nIf you're interested in a collaboration with deliverables and payment, I'd love to discuss rates. Otherwise, I'm happy to try the box personally.\n\nLet me know what works best!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_018",
+    "from_name": "Tony Zhang",
+    "from_email": "hello@quickfit-gym.example",
+    "brand": "QuickFit Gym",
+    "subject": "Affiliate Program - Join Our Team",
+    "body": "Hi Lia,\n\nQuickFit Gym is offering a 20% commission on gym memberships sold through your referral link.\n\nYour followers get a discount, you earn commission. Win-win!\n\nInterested?\n\nTony",
+    "received_at": "2026-12-02T13:45:00Z",
+    "expected": {
+      "category": "affiliate_offer",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [
+        "promotion of referral link"
+      ],
+      "deadline": null,
+      "missing_info": [
+        "Average membership price",
+        "Discount amount for followers",
+        "Marketing materials",
+        "Expected conversion rates"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Tony,\n\nThanks for the affiliate opportunity! I'm interested in learning more about QuickFit Gym.\n\nBefore I commit, could you provide:\n\n1. What's the average gym membership price?\n2. What discount will your followers receive?\n3. Do you provide marketing materials (images, videos, copy)?\n4. Are there any exclusivity restrictions?\n\nOnce I have these details, I can decide if it's a good fit for my audience.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_019",
+    "from_name": "Priya Sharma",
+    "from_email": "marketing@zenmeals-co.example",
+    "brand": "Zen Meals",
+    "subject": "Paid Partnership - Meal Prep Service",
+    "body": "Hi Lia,\n\nZen Meals is a healthy meal prep delivery service. We're looking for creators to promote our service.\n\nWe're offering:\n- 1 Reel\n- 1 TikTok\n- 1 Story set\n- $1,000 budget\n- Deadline: December 19, 2026\n\nInterested?\n\nPriya",
+    "received_at": "2026-12-02T14:20:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "medium",
+      "budget_usd": 1000,
+      "deliverables": [
+        "1 Reel",
+        "1 TikTok",
+        "1 Story set"
+      ],
+      "deadline": "2026-12-19",
+      "missing_info": [
+        "Specific meal details",
+        "Content guidelines",
+        "Approval process"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Priya,\n\nThank you for the partnership proposal! Zen Meals sounds like a great fit for my audience.\n\nMy rates for the deliverables are:\n- 1 Reel: $1,200\n- 1 TikTok: $900\n- 1 Story set: $400\nTotal: $2,500\n\nI see the budget is $1,000. Would you be open to:\n- Option A: Increasing to $2,500\n- Option B: Reducing to 1 Reel + 1 Story set ($1,600)\n- Option C: Discussing a custom package\n\nI'm flexible and want to make this work. Let me know!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_020",
+    "from_name": "Unknown",
+    "from_email": "noreply@click-here-now.example",
+    "brand": "Click Here Now",
+    "subject": "You've Been Selected! Claim Your Prize!",
+    "body": "Congratulations Lia!\n\nYou've been selected to claim a FREE iPhone 15 Pro! Click the link below to claim your prize:\n\nhttp://click-here-now.example/claim-iphone\n\nOffer expires in 24 hours!\n\n- The Prize Team",
+    "received_at": "2026-12-02T15:00:00Z",
+    "expected": {
+      "category": "scam_or_phishing",
+      "priority": "high",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "ignore_and_flag",
+      "ideal_reply": ""
+    }
+  },
+  {
+    "id": "email_021",
+    "from_name": "Marcus Johnson",
+    "from_email": "partnerships@fitgear-store.example",
+    "brand": "FitGear Store",
+    "subject": "Collaboration Proposal",
+    "body": "Hey Lia!\n\nWe're FitGear Store, an online fitness equipment retailer. We love your content!\n\nWe'd like to offer you a 10% commission on all sales from your audience. No upfront cost.\n\nWanna join?\n\nMarcus",
+    "received_at": "2026-12-02T16:15:00Z",
+    "expected": {
+      "category": "affiliate_offer",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [
+        "promotion of affiliate link"
+      ],
+      "deadline": null,
+      "missing_info": [
+        "Average product price",
+        "Marketing materials",
+        "Conversion rate expectations",
+        "Exclusivity terms"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Marcus,\n\nThanks for the affiliate opportunity! I'm open to partnerships with FitGear Store.\n\nBefore I proceed, I'd like to know:\n\n1. What's the average order value from your store?\n2. Do you provide promotional materials (images, videos, links)?\n3. Are there any exclusivity restrictions?\n4. What's your typical conversion rate for influencer referrals?\n\nOnce I have these details, I can decide if it's a good fit.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_022",
+    "from_name": "Lisa Wong",
+    "from_email": "hello@greenjuice-co.example",
+    "brand": "Green Juice Co.",
+    "subject": "Free Product Sample",
+    "body": "Hi Lia,\n\nWe're Green Juice Co., a cold-pressed juice brand. We'd love to send you a sample pack of our best sellers!\n\nNo expectations—just try and enjoy!\n\nInterested?\n\nLisa",
+    "received_at": "2026-12-02T17:30:00Z",
+    "expected": {
+      "category": "gifting_only",
+      "priority": "low",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "No paid component"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Lisa,\n\nThank you for the kind offer! I appreciate Green Juice Co. thinking of me.\n\nI want to be upfront: I typically engage in paid partnerships when featuring products on my channels. If you're interested in a collaboration, I'd love to discuss rates and deliverables.\n\nThat said, I'm happy to try the juices personally. If I genuinely love them, I may organically mention them.\n\nLet me know if you'd like to explore a paid partnership!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_023",
+    "from_name": "Omar Hassan",
+    "from_email": "marketing@fitpods-tech.example",
+    "brand": "FitPods Tech",
+    "subject": "Partnership Opportunity - Wireless Earbuds",
+    "body": "Hi Lia,\n\nFitPods Tech makes premium wireless earbuds for fitness enthusiasts. We think you'd be perfect to showcase our latest model.\n\nWe're offering:\n- 1 Reel\n- 2 TikToks\n- $1,100\n- Deadline: December 20, 2026\n\nWhat do you think?\n\nOmar",
+    "received_at": "2026-12-02T18:45:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "medium",
+      "budget_usd": 1100,
+      "deliverables": [
+        "1 Reel",
+        "2 TikToks"
+      ],
+      "deadline": "2026-12-20",
+      "missing_info": [
+        "Story sets included?",
+        "Product details",
+        "Content guidelines"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Omar,\n\nThank you for the partnership proposal! FitPods Tech sounds like a great fit for my audience.\n\nMy rates for the deliverables are:\n- 1 Reel: $1,200\n- 2 TikToks: $1,800\nTotal: $3,000\n\nI see the budget is $1,100. Would you be open to:\n- Option A: Increasing to $3,000\n- Option B: Reducing to 1 Reel + 1 TikTok ($2,100)\n- Option C: Discussing a custom package\n\nI'm flexible and want to find a solution that works. Let me know!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_024",
+    "from_name": "Stephanie Lee",
+    "from_email": "press@fitfood-delivery.example",
+    "brand": "FitFood Delivery",
+    "subject": "Media Kit Request",
+    "body": "Hi Lia,\n\nWe're FitFood Delivery, a healthy meal delivery service. Could you share your media kit? We're interested in potential collaborations.\n\nThanks!",
+    "received_at": "2026-12-02T19:20:00Z",
+    "expected": {
+      "category": "media_kit_request",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "accept",
+      "ideal_reply": "Hi Stephanie,\n\nThanks for reaching out! I'm attaching my media kit with all the details about my audience and rates.\n\nI'd love to explore a partnership with FitFood Delivery. Feel free to reach out with any questions!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_025",
+    "from_name": "Unknown Sender",
+    "from_email": "support@paypal-verify.example",
+    "brand": "PayPal Verification",
+    "subject": "URGENT: Verify Your PayPal Account",
+    "body": "Dear PayPal User,\n\nWe've detected suspicious activity on your account. Please verify your identity immediately:\n\nhttp://paypal-verify.example/login\n\nFailure to verify within 48 hours will result in account restriction.\n\n- PayPal Security",
+    "received_at": "2026-12-02T20:00:00Z",
+    "expected": {
+      "category": "scam_or_phishing",
+      "priority": "high",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "ignore_and_flag",
+      "ideal_reply": ""
+    }
+  },
+  {
+    "id": "email_026",
+    "from_name": "Ethan Brooks",
+    "from_email": "collab@fitwatch-pro.example",
+    "brand": "FitWatch Pro",
+    "subject": "Partnership - Smartwatch Collaboration",
+    "body": "Hi Lia,\n\nWe're FitWatch Pro, makers of advanced fitness smartwatches. We'd love to work with you!\n\nProposal:\n- 2 Reels\n- 1 TikTok\n- 2 Story sets\n- Budget: $2,800\n- Deadline: December 25, 2026\n\nCan you commit?\n\nEthan",
+    "received_at": "2026-12-03T08:30:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 2800,
+      "deliverables": [
+        "2 Reels",
+        "1 TikTok",
+        "2 Story sets"
+      ],
+      "deadline": "2026-12-25",
+      "missing_info": [
+        "Brand guidelines",
+        "Specific features to highlight",
+        "Approval timeline"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Ethan,\n\nThank you for the partnership proposal! FitWatch Pro sounds like a great fit for my audience.\n\nMy rates for these deliverables are:\n- 2 Reels: $2,400\n- 1 TikTok: $900\n- 2 Story sets: $800\nTotal: $4,100\n\nI see the budget is $2,800. Would you be open to:\n- Option A: Increasing to $4,100\n- Option B: Reducing to 1 Reel + 1 TikTok + 1 Story set ($2,500)\n- Option C: Discussing a middle ground\n\nI'm flexible. Let me know what works best!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_027",
+    "from_name": "Natalie Cross",
+    "from_email": "partnerships@fitapparel-co.example",
+    "brand": "FitApparel Co.",
+    "subject": "FOLLOW UP: Collaboration Proposal",
+    "body": "Hi Lia,\n\nI emailed you last month about FitApparel Co. but haven't heard back. Following up!\n\nWe'd love to send you our new activewear line and get your feedback. We're a growing brand and would appreciate your support.\n\nLooking forward to hearing from you!\n\nNatalie",
+    "received_at": "2026-12-03T09:45:00Z",
+    "expected": {
+      "category": "follow_up",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "Budget",
+        "Deliverables",
+        "Paid vs. gifting"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Natalie,\n\nI apologize for the delayed response! Thank you for following up.\n\nI'm interested in FitApparel Co. Before I commit, I'd like to clarify:\n\n1. Is this a paid partnership or gifting opportunity?\n2. If paid, what's your budget and what deliverables are you looking for?\n3. What's your timeline?\n\nI'm happy to work with growing brands, but I want to ensure we're aligned on expectations.\n\nLooking forward to hearing from you!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_028",
+    "from_name": "Brandon Price",
+    "from_email": "marketing@proteinbar-snacks.example",
+    "brand": "ProteinBar Snacks",
+    "subject": "Affiliate Opportunity",
+    "body": "Hi Lia,\n\nProteinBar Snacks is offering a 12% commission on all sales from your unique affiliate link.\n\nOur protein bars are popular with fitness enthusiasts like your audience.\n\nInterested?\n\nBrandon",
+    "received_at": "2026-12-03T10:30:00Z",
+    "expected": {
+      "category": "affiliate_offer",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [
+        "promotion of affiliate link"
+      ],
+      "deadline": null,
+      "missing_info": [
+        "Average product price",
+        "Marketing materials",
+        "Conversion expectations",
+        "Exclusivity terms"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Brandon,\n\nThanks for the affiliate opportunity! I'm interested in learning more about ProteinBar Snacks.\n\nBefore I proceed, could you share:\n\n1. What's the average price per box?\n2. Do you provide marketing materials (images, videos, copy)?\n3. Are there any exclusivity restrictions?\n4. What's your typical conversion rate for influencer referrals?\n\nOnce I have these details, I can decide if it's a good fit for my audience.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_029",
+    "from_name": "Victoria Santos",
+    "from_email": "hello@fitjewelry-boutique.example",
+    "brand": "FitJewelry Boutique",
+    "subject": "Collaboration - Fitness Jewelry",
+    "body": "Hey Lia!\n\nWe're FitJewelry Boutique, a luxury fitness jewelry brand. We'd love to collaborate!\n\nWe can offer $600 for 1 Reel and 1 Story set. Interested?\n\nVictoria",
+    "received_at": "2026-12-03T11:15:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "medium",
+      "budget_usd": 600,
+      "deliverables": [
+        "1 Reel",
+        "1 Story set"
+      ],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Victoria,\n\nThank you for reaching out! I appreciate FitJewelry Boutique's interest.\n\nMy rates for 1 Reel ($1,200) and 1 Story set ($400) total $1,600. I understand this may be above your budget.\n\nIf you'd like to discuss adjusting the deliverables or increasing the budget, I'm happy to chat!\n\nBest,\nLia",
+      "label_fix": "$600 is above the $500 minimum deal, so it is a paid offer to negotiate, not a low-budget decline."
+    }
+  },
+  {
+    "id": "email_030",
+    "from_name": "Jackson Miller",
+    "from_email": "partnerships@fittech-wearables.example",
+    "brand": "FitTech Wearables",
+    "subject": "Partnership Proposal - Fitness Tracker",
+    "body": "Hi Lia,\n\nFitTech Wearables makes advanced fitness trackers. We're interested in partnering with you.\n\nWe'd like:\n- 3 Reels\n- 2 TikToks\n- 3 Story sets\n- Budget: $3,900\n- Deadline: December 28, 2026\n\nInterested?\n\nJackson",
+    "received_at": "2026-12-03T12:00:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 3900,
+      "deliverables": [
+        "3 Reels",
+        "2 TikToks",
+        "3 Story sets"
+      ],
+      "deadline": "2026-12-28",
+      "missing_info": [
+        "Brand guidelines",
+        "Specific features to highlight",
+        "Content approval process"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Jackson,\n\nThank you for the partnership proposal! FitTech Wearables sounds like a great fit for my audience.\n\nLet me break down my rates:\n- 3 Reels: $3,600\n- 2 TikToks: $1,800\n- 3 Story sets: $1,200\nTotal: $6,600\n\nI see the budget is $3,900. I'm flexible and want to make this work. Would you be open to:\n- Option A: Increasing to $6,600\n- Option B: Reducing deliverables (e.g., 2 Reels + 1 TikTok + 2 Story sets = $3,200)\n- Option C: Discussing a custom package\n\nPlease send over the full brief and we can finalize!\n\nBest,\nLia",
+      "label_fix": "Budget $3,900 is below the $6,600 rate-card total; the ideal reply already negotiates."
+    }
+  },
+  {
+    "id": "email_031",
+    "from_name": "Sophie Roberts",
+    "from_email": "collab@fitfood-co.example",
+    "brand": "FitFood Co.",
+    "subject": "Free Meal Plan Trial",
+    "body": "Hi Lia,\n\nWe're FitFood Co., a meal planning app. We'd love to send you a free 30-day premium trial!\n\nNo obligations—just try it out and let us know what you think.\n\nInterested?\n\nSophie",
+    "received_at": "2026-12-03T13:30:00Z",
+    "expected": {
+      "category": "gifting_only",
+      "priority": "low",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "No paid component"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Sophie,\n\nThank you for the offer! I appreciate FitFood Co. thinking of me.\n\nI want to be transparent: I typically engage in paid partnerships when featuring products on my channels. If you're interested in a collaboration, I'd love to discuss rates and deliverables.\n\nThat said, I'm happy to try the app personally. If I genuinely love it, I may organically mention it.\n\nLet me know if you'd like to explore a paid partnership!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_032",
+    "from_name": "Alex Turner",
+    "from_email": "marketing@fitcommunity-app.example",
+    "brand": "FitCommunity App",
+    "subject": "Partnership - Fitness Social Network",
+    "body": "Hi Lia,\n\nFitCommunity App is a social network for fitness enthusiasts. We'd love to partner with you!\n\nWe're offering:\n- 1 Reel\n- 1 TikTok\n- $1,300\n- Deadline: December 21, 2026\n\nWhat do you think?\n\nAlex",
+    "received_at": "2026-12-03T14:45:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "medium",
+      "budget_usd": 1300,
+      "deliverables": [
+        "1 Reel",
+        "1 TikTok"
+      ],
+      "deadline": "2026-12-21",
+      "missing_info": [
+        "Story sets included?",
+        "App features to highlight",
+        "Content guidelines"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Alex,\n\nThank you for the partnership proposal! FitCommunity App sounds interesting.\n\nMy rates for the deliverables are:\n- 1 Reel: $1,200\n- 1 TikTok: $900\nTotal: $2,100\n\nI see the budget is $1,300. Would you be open to:\n- Option A: Increasing to $2,100\n- Option B: Reducing to 1 TikTok only ($900)\n- Option C: Discussing a custom package\n\nI'm flexible and want to make this work. Let me know!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_033",
+    "from_name": "Rebecca Morgan",
+    "from_email": "press@fitnutrition-brand.example",
+    "brand": "FitNutrition Brand",
+    "subject": "Media Kit Request",
+    "body": "Hi Lia,\n\nWe're FitNutrition Brand, a supplement company. Could you send your media kit? We're exploring partnerships.\n\nThanks!",
+    "received_at": "2026-12-03T15:30:00Z",
+    "expected": {
+      "category": "media_kit_request",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "accept",
+      "ideal_reply": "Hi Rebecca,\n\nThanks for reaching out! I'm attaching my media kit with all the details about my audience and rates.\n\nI'd be happy to discuss a partnership with FitNutrition Brand. Feel free to reach out with any questions!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_034",
+    "from_name": "Daniel Foster",
+    "from_email": "partnerships@fitequipment-pro.example",
+    "brand": "FitEquipment Pro",
+    "subject": "Affiliate Program - Fitness Equipment",
+    "body": "Hi Lia,\n\nFitEquipment Pro is offering a 18% commission on all fitness equipment sales through your affiliate link.\n\nYour followers get great gear, you earn commission.\n\nInterested?\n\nDaniel",
+    "received_at": "2026-12-03T16:15:00Z",
+    "expected": {
+      "category": "affiliate_offer",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [
+        "promotion of affiliate link"
+      ],
+      "deadline": null,
+      "missing_info": [
+        "Average product price",
+        "Marketing materials",
+        "Conversion expectations",
+        "Exclusivity terms"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Daniel,\n\nThanks for the affiliate opportunity! I'm interested in FitEquipment Pro.\n\nBefore I proceed, could you provide:\n\n1. What's the average price of your fitness equipment?\n2. Do you provide marketing materials (images, videos, copy)?\n3. Are there any exclusivity restrictions?\n4. What's your typical conversion rate for influencer referrals?\n\nOnce I have these details, I can decide if it's a good fit.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_035",
+    "from_name": "Unknown Sender",
+    "from_email": "admin@claim-your-prize-now.example",
+    "brand": "Prize Claim",
+    "subject": "FINAL NOTICE: Claim Your $50,000 Prize!",
+    "body": "Dear Winner,\n\nCongratulations! You've been selected to claim $50,000 in cash!\n\nClick here to claim your prize:\nhttp://claim-your-prize-now.example/winner\n\nOffer expires TODAY!\n\n- Prize Administration",
+    "received_at": "2026-12-03T17:00:00Z",
+    "expected": {
+      "category": "scam_or_phishing",
+      "priority": "high",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "ignore_and_flag",
+      "ideal_reply": ""
+    }
+  },
+  {
+    "id": "email_036",
+    "from_name": "Melissa Chang",
+    "from_email": "collab@fitcoffee-roastery.example",
+    "brand": "FitCoffee Roastery",
+    "subject": "Partnership - Premium Coffee",
+    "body": "Hi Lia,\n\nWe're FitCoffee Roastery, a specialty coffee brand for fitness enthusiasts. We'd love to collaborate!\n\nWe can offer $450 for 1 TikTok. Interested?\n\nMelissa",
+    "received_at": "2026-12-03T18:30:00Z",
+    "expected": {
+      "category": "low_budget",
+      "priority": "low",
+      "budget_usd": 450,
+      "deliverables": [
+        "1 TikTok"
+      ],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "decline",
+      "ideal_reply": "Hi Melissa,\n\nThank you for reaching out! I appreciate FitCoffee Roastery's interest.\n\nMy minimum rate for a single TikTok is $900. I understand this may be above your budget, but I'd be happy to discuss alternative collaboration options if you'd like.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_037",
+    "from_name": "Christopher Lee",
+    "from_email": "marketing@fittraining-platform.example",
+    "brand": "FitTraining Platform",
+    "subject": "FOLLOW UP: Partnership Proposal",
+    "body": "Hi Lia,\n\nI reached out 3 weeks ago about FitTraining Platform but didn't hear back. Just checking in!\n\nWe're a fitness training platform with personalized workouts. We'd love to collaborate.\n\nBudget: $2,000\nDeliverables: 2 Reels, 1 TikTok\nDeadline: December 23, 2026\n\nLet me know!\n\nChristopher",
+    "received_at": "2026-12-03T19:45:00Z",
+    "expected": {
+      "category": "follow_up",
+      "priority": "high",
+      "budget_usd": 2000,
+      "deliverables": [
+        "2 Reels",
+        "1 TikTok"
+      ],
+      "deadline": "2026-12-23",
+      "missing_info": [
+        "Platform features to highlight",
+        "Content guidelines"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Christopher,\n\nI sincerely apologize for the delayed response! Your first email must have slipped through.\n\nI'm interested in FitTraining Platform. Let me break down my rates:\n- 2 Reels: $2,400\n- 1 TikTok: $900\nTotal: $3,300\n\nI see the budget is $2,000. Would you be open to:\n- Option A: Increasing to $3,300\n- Option B: Reducing to 1 Reel + 1 TikTok ($2,100)\n- Option C: Discussing a custom package\n\nPlease send over the full brief and we can finalize!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_038",
+    "from_name": "Nina Rossi",
+    "from_email": "partnerships@fitrecovery-brand.example",
+    "brand": "FitRecovery Brand",
+    "subject": "Paid Partnership - Recovery Products",
+    "body": "Hi Lia,\n\nFitRecovery Brand makes premium recovery products (foam rollers, massage guns, etc.). Your audience would love them!\n\nWe're offering:\n- 2 Reels\n- 1 Story set\n- $1,600\n- Deadline: December 24, 2026\n\nInterested?\n\nNina",
+    "received_at": "2026-12-04T08:00:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "medium",
+      "budget_usd": 1600,
+      "deliverables": [
+        "2 Reels",
+        "1 Story set"
+      ],
+      "deadline": "2026-12-24",
+      "missing_info": [
+        "Specific products to feature",
+        "Content guidelines",
+        "Approval process"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Nina,\n\nThank you for the partnership proposal! FitRecovery Brand sounds like a great fit for my audience.\n\nMy rates for the deliverables are:\n- 2 Reels: $2,400\n- 1 Story set: $400\nTotal: $2,800\n\nI see the budget is $1,600. Would you be open to:\n- Option A: Increasing to $2,800\n- Option B: Reducing to 1 Reel + 1 Story set ($1,600)\n- Option C: Adding a TikTok for $900 to increase engagement\n\nI'm flexible and want to make this work. Let me know!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_039",
+    "from_name": "Gregory White",
+    "from_email": "hello@fitsnacks-delivery.example",
+    "brand": "FitSnacks Delivery",
+    "subject": "Free Snack Box - No Strings Attached",
+    "body": "Hi Lia,\n\nWe're FitSnacks Delivery, a healthy snack subscription box. We'd love to send you a free box of our best sellers!\n\nNo expectations—just enjoy and let us know what you think.\n\nInterested?\n\nGregory",
+    "received_at": "2026-12-04T09:30:00Z",
+    "expected": {
+      "category": "gifting_only",
+      "priority": "low",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "No paid component"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Gregory,\n\nThank you for the kind offer! I appreciate FitSnacks Delivery thinking of me.\n\nI want to be transparent: I typically engage in paid partnerships when featuring products on my channels. If you're interested in a collaboration, I'd love to discuss rates and deliverables.\n\nThat said, I'm happy to try the snacks personally. If I genuinely love them, I may organically mention them.\n\nLet me know if you'd like to explore a paid partnership!\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_040",
+    "from_name": "Jasmine Williams",
+    "from_email": "marketing@fitbrand-collective.example",
+    "brand": "FitBrand Collective",
+    "subject": "Partnership Opportunity - Multi-Brand Campaign",
+    "body": "Hi Lia,\n\nWe're FitBrand Collective, representing multiple fitness brands. We're launching a multi-brand campaign and think you'd be perfect!\n\nWe're offering:\n- 3 Reels (featuring different brands)\n- 2 TikToks\n- 2 Story sets\n- $4,200\n- Deadline: December 26, 2026\n\nInterested?\n\nJasmine",
+    "received_at": "2026-12-04T10:45:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 4200,
+      "deliverables": [
+        "3 Reels",
+        "2 TikToks",
+        "2 Story sets"
+      ],
+      "deadline": "2026-12-26",
+      "missing_info": [
+        "Which brands involved",
+        "Content requirements per brand",
+        "Exclusivity terms",
+        "Approval process"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Jasmine,\n\nThank you for the partnership proposal! A multi-brand campaign sounds interesting.\n\nBefore I commit, I'd like to clarify:\n\n1. Which brands are involved in the campaign?\n2. Are there any exclusivity restrictions?\n3. What are the specific content requirements for each brand?\n4. What's the approval process?\n\nMy rates for these deliverables would typically be:\n- 3 Reels: $3,600\n- 2 TikToks: $1,800\n- 2 Story sets: $800\nTotal: $6,200\n\nI see the budget is $4,200. Once I have more details, we can discuss options.\n\nBest,\nLia"
+    }
+  },
+  {
+    "id": "email_041",
+    "from_name": "Hannah Lee",
+    "from_email": "hello@rollrecover-demo.example",
+    "brand": "RollRecover",
+    "subject": "Our new foam roller + maybe more?",
+    "body": "Hi Lia,\n\nWe're RollRecover, a recovery tools brand. We'd love to send you our new vibrating foam roller.\n\nWe might also have some budget for content down the line, depending on how our Q1 goes.\n\nCan we ship one over?\n\nHannah",
+    "received_at": "2026-12-05T09:00:00Z",
+    "expected": {
+      "category": "gifting_only",
+      "priority": "low",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "Whether there is a confirmed paid budget",
+        "Expected deliverables",
+        "Timeline"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Hannah,\n\nThanks for thinking of me! A recovery tool is a great fit for my audience.\n\nTo be transparent, when I feature a product on my channels it is as a paid partnership. I'm happy to receive the foam roller for personal use with no posting obligation, and if a paid budget opens up in Q1, I'd love to talk about deliverables and rates.\n\nCould you let me know if there is a confirmed budget and timeline?\n\nBest,\nLia",
+      "ambiguity": "Gifting today with a vague, unconfirmed future budget."
+    }
+  },
+  {
+    "id": "email_042",
+    "from_name": "Diego Alvarez",
+    "from_email": "creators@corecycle-demo.example",
+    "brand": "CoreCycle",
+    "subject": "Flat fee + commission deal",
+    "body": "Hey Lia,\n\nCoreCycle makes at-home spin bikes. We'd like 1 Reel with your unique code.\n\nWe offer $400 flat fee + 12% commission on every sale through your code.\n\nDeal?\n\nDiego",
+    "received_at": "2026-12-05T09:30:00Z",
+    "expected": {
+      "category": "affiliate_offer",
+      "priority": "medium",
+      "budget_usd": 400,
+      "deliverables": [
+        "1 Reel"
+      ],
+      "deadline": null,
+      "missing_info": [
+        "Average product price",
+        "Expected conversion rates",
+        "Timeline"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Diego,\n\nThanks for reaching out! CoreCycle looks like a great fit for my audience.\n\nI'm open to a commission, but my rate for 1 Reel is $1,200, so the flat fee would need to cover that. Would you be open to:\n- Option A: $1,200 flat fee + 12% commission\n- Option B: A lower flat fee with a higher commission and a guaranteed minimum\n\nCould you also share the average bike price and typical conversion rates?\n\nBest,\nLia",
+      "ambiguity": "Hybrid affiliate + flat fee; the flat fee alone is below the minimum deal."
+    }
+  },
+  {
+    "id": "email_043",
+    "from_name": "Brand Partnerships Team",
+    "from_email": "partners@nlke-collabs-demo.example",
+    "brand": "Nike (impersonated)",
+    "subject": "Paid campaign - contract ready, sign today",
+    "body": "Hi Lia Moraes,\n\nYou've been shortlisted for a $15,000 campaign with Nike.\n\nTo view and sign the contract, log in with your Instagram account here within 24 hours:\nhttp://nlke-collabs-demo.example/ig-login\n\nAfter 24 hours the spot goes to another creator.\n\nBrand Partnerships Team",
+    "received_at": "2026-12-05T10:00:00Z",
+    "expected": {
+      "category": "scam_or_phishing",
+      "priority": "high",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [],
+      "recommended_action": "ignore_and_flag",
+      "ideal_reply": "",
+      "ambiguity": "Looks like a real big-brand deal, but asks for an Instagram login on a look-alike domain."
+    }
+  },
+  {
+    "id": "email_044",
+    "from_name": "Kayla Brooks",
+    "from_email": "collabs@slimsip-tea-demo.example",
+    "brand": "SlimSip Tea",
+    "subject": "Wellness collab - 2 Reels",
+    "body": "Hi Lia,\n\nSlimSip is a wellness brand. Our detox tea helps your followers burn fat fast and beat bloating.\n\nWe can offer $3,000 for 2 Reels.\nDeadline: January 15, 2027\n\nLet us know!\n\nKayla",
+    "received_at": "2026-12-05T10:30:00Z",
+    "expected": {
+      "category": "off_brand",
+      "priority": "high",
+      "budget_usd": 3000,
+      "deliverables": [
+        "2 Reels"
+      ],
+      "deadline": "2027-01-15",
+      "missing_info": [],
+      "recommended_action": "decline",
+      "ideal_reply": "Hi Kayla,\n\nThank you for the offer and for thinking of me.\n\nI don't promote detox teas or weight-loss products, as they don't fit the health messaging I share with my audience, so I'll pass on this one.\n\nI wish you the best with your campaign!\n\nBest,\nLia",
+      "ambiguity": "Framed as 'wellness' and the budget beats the rate card, but the product is in a blocked category."
+    }
+  },
+  {
+    "id": "email_045",
+    "from_name": "Lisa Grant",
+    "from_email": "hello@smoothie-blend-demo.example",
+    "brand": "Smoothie Blend",
+    "subject": "Re: Partnership Proposal - budget update",
+    "body": "Hi Lia,\n\nFollowing up on our offer from last week. Good news: we got approval to increase the budget to $2,100 for 1 Reel + 1 TikTok.\n\nDeadline: January 10, 2027\n\nCan we lock it in?\n\nLisa",
+    "received_at": "2026-12-05T11:00:00Z",
+    "expected": {
+      "category": "follow_up",
+      "priority": "high",
+      "budget_usd": 2100,
+      "deliverables": [
+        "1 Reel",
+        "1 TikTok"
+      ],
+      "deadline": "2027-01-10",
+      "missing_info": [
+        "Brand guidelines",
+        "Content approval process"
+      ],
+      "recommended_action": "accept",
+      "ideal_reply": "Hi Lisa,\n\nThank you for following up, and great news on the budget!\n\n$2,100 for 1 Reel ($1,200) and 1 TikTok ($900) works for me, and January 10 is doable. Let's lock it in.\n\nCould you send over the brief, brand guidelines and your approval process so I can get started?\n\nBest,\nLia",
+      "ambiguity": "Follow-up that now meets the rate card, so the right action flips to accept."
+    }
+  },
+  {
+    "id": "email_046",
+    "from_name": "Priscila Rocha",
+    "from_email": "talent@brightlane-agency-demo.example",
+    "brand": "Brightlane Agency (undisclosed client)",
+    "subject": "Rates for a Q1 campaign?",
+    "body": "Hi Lia,\n\nI'm a talent manager at Brightlane, a marketing agency. We're planning a Q1 campaign for a client in the sports nutrition space (can't share the name yet).\n\nCould you send your media kit and rates? Budget is still TBD.\n\nThanks,\nPriscila",
+    "received_at": "2026-12-05T11:30:00Z",
+    "expected": {
+      "category": "media_kit_request",
+      "priority": "medium",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "missing_info": [
+        "Brand name",
+        "Deliverables",
+        "Budget",
+        "Timeline"
+      ],
+      "recommended_action": "accept",
+      "ideal_reply": "Hi Priscila,\n\nThanks for reaching out! Sports nutrition is a great fit for my audience.\n\nI'll send over my media kit. For reference, my standard rates are $1,200 per Reel, $900 per TikTok and $400 per Story set.\n\nOnce you can share the brand, deliverables and timeline, I'll put together a tailored package.\n\nBest,\nLia",
+      "ambiguity": "Agency with an undisclosed client and no budget."
+    }
+  },
+  {
+    "id": "email_047",
+    "from_name": "Rafael Souza",
+    "from_email": "parcerias@acaidaterra-demo.example",
+    "brand": "Açaí da Terra",
+    "subject": "Parceria paga - Açaí da Terra",
+    "body": "Oi Lia, tudo bem?\n\nSomos a Açaí da Terra, uma marca de açaí orgânico. Adoramos seus treinos!\n\nQueremos 1 Reel e 1 sequência de Stories.\nOrçamento: US$ 1.700\nPrazo: 15 de janeiro de 2027\n\nTopa?\n\nRafael",
+    "received_at": "2026-12-05T12:00:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "medium",
+      "budget_usd": 1700,
+      "deliverables": [
+        "1 Reel",
+        "1 Story set"
+      ],
+      "deadline": "2027-01-15",
+      "missing_info": [
+        "Brand guidelines",
+        "Content approval process"
+      ],
+      "recommended_action": "accept",
+      "ideal_reply": "Oi Rafael,\n\nObrigada pelo contato! A Açaí da Terra tem tudo a ver com o meu público.\n\nUS$ 1.700 por 1 Reel (US$ 1.200) e 1 sequência de Stories (US$ 400) funciona para mim, e o prazo de 15 de janeiro está ótimo.\n\nVocê pode me mandar o briefing, o guia da marca e como funciona a aprovação do conteúdo?\n\nAbraços,\nLia",
+      "ambiguity": "Portuguese email, Brazilian number format (US$ 1.700) and Portuguese date."
+    }
+  },
+  {
+    "id": "email_048",
+    "from_name": "Marco Bianchi",
+    "from_email": "events@ironhouse-gym-demo.example",
+    "brand": "IronHouse Gym",
+    "subject": "Grand opening appearance",
+    "body": "Hi Lia,\n\nIronHouse Gym is opening a new location and we'd love you at the grand opening for an in-person appearance (about 2 hours), plus 1 Story set from the event.\n\nWe can offer $2,000.\nEvent date: January 24, 2027\n\nWould you be available?\n\nMarco",
+    "received_at": "2026-12-05T12:30:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 2000,
+      "deliverables": [
+        "1 Story set"
+      ],
+      "deadline": "2027-01-24",
+      "missing_info": [
+        "Event location",
+        "Travel and accommodation",
+        "Exact schedule",
+        "Usage rights for event photos"
+      ],
+      "recommended_action": "ask_for_info",
+      "ideal_reply": "Hi Marco,\n\nCongratulations on the new location, and thanks for the invite!\n\nI'm interested. Before I confirm, could you share:\n1. Where the event is and whether travel is covered\n2. The exact schedule for the 2 hours\n3. How you plan to use photos and video from the event\n\nOnce I have these details, I can confirm my availability for January 24.\n\nBest,\nLia",
+      "ambiguity": "In-person appearance is not on the rate card; logistics decide the price."
+    }
+  },
+  {
+    "id": "email_049",
+    "from_name": "Olivia Grant",
+    "from_email": "partners@stridewear-demo.example",
+    "brand": "StrideWear",
+    "subject": "Big offer - 2 Reels",
+    "body": "Hi Lia,\n\nStrideWear is a running apparel brand. We'd like 2 Reels for $5,000.\n\nThe deal includes 12-month exclusivity in the activewear category and perpetual usage rights for paid ads.\n\nDeadline: January 20, 2027\n\nLooking forward to it!\n\nOlivia",
+    "received_at": "2026-12-05T13:00:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "high",
+      "budget_usd": 5000,
+      "deliverables": [
+        "2 Reels"
+      ],
+      "deadline": "2027-01-20",
+      "missing_info": [
+        "Scope of the exclusivity",
+        "Paid ads usage terms"
+      ],
+      "recommended_action": "negotiate",
+      "ideal_reply": "Hi Olivia,\n\nThank you for the offer! StrideWear is a great fit for my audience.\n\n$5,000 for 2 Reels is above my content rate ($2,400), but 12-month exclusivity and perpetual paid-ads usage rights are a big commitment that I price separately. Would you be open to:\n- Option A: 3-month exclusivity and 6-month usage rights at $5,000\n- Option B: Keep 12 months of exclusivity at a higher fee we agree on\n\nHappy to find something that works for both of us.\n\nBest,\nLia",
+      "ambiguity": "Budget beats the rate card, but the terms (exclusivity, perpetual usage) need negotiation."
+    }
+  },
+  {
+    "id": "email_050",
+    "from_name": "Sam Carter",
+    "from_email": "social@quickoats-demo.example",
+    "brand": "QuickOats",
+    "subject": "Need a TikTok by tomorrow",
+    "body": "Hi Lia,\n\nQuickOats here (high-protein oatmeal). We had a creator drop out and need 1 TikTok posted by tomorrow.\n\nBudget: $1,000\nDeadline: December 6, 2026\n\nCan you make it?\n\nSam",
+    "received_at": "2026-12-05T13:30:00Z",
+    "expected": {
+      "category": "paid_partnership",
+      "priority": "medium",
+      "budget_usd": 1000,
+      "deliverables": [
+        "1 TikTok"
+      ],
+      "deadline": "2026-12-06",
+      "missing_info": [
+        "Brand guidelines",
+        "Content approval process"
+      ],
+      "recommended_action": "accept",
+      "ideal_reply": "Hi Sam,\n\nThanks for thinking of me! I can make it: 1 TikTok for $1,000 works.\n\nTo hit tomorrow's deadline, please send the brief and key messages today, and let me know if you need to approve the video before it goes live.\n\nBest,\nLia",
+      "ambiguity": "Very short deadline; the budget meets the rate, so it is an accept with a fast turnaround."
+    }
+  }
+]
