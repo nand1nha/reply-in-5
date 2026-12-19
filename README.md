@@ -105,11 +105,12 @@ Results on the 50 emails:
 |---|---|---|
 | category / priority / action | 100% / 100% / 100% | 100% / 100% / 100% |
 | budget / deadline / deliverables | 100% / 100% / 100% | 100% / 100% / 100% |
-| missing-info recall | 65% | 73.5% |
+| missing-info recall | 65% | 74.5% |
 | reply checks (greeting, sign-off, no invented prices, no reply to scams) | 100% | 100% |
-| time for the whole inbox | < 1 s | 236 s (4 in parallel) |
+| time for the whole inbox | < 1 s | 421 s (2 in parallel, ~8 s per email) |
+| emails that fell back to rules | n/a | 1 of 50 (one 45 s timeout) |
 
-In the first Adaption run, 7 of 50 emails fell back to rules/template (rate limits, empty or truncated responses).
+A first run with 4 parallel calls hit rate limits and had 7 of 50 fallbacks (429s, empty or truncated responses).
 The client now honors `Retry-After`, retries empty/invalid JSON once, and defaults to 2 parallel calls.
 
 Honest caveat: the rules were written while looking at this dataset, so 100% here means the rules match the
