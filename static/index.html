@@ -218,10 +218,24 @@ function render(email, t, expected, loading) {
 $("#newBtn").onclick = () => { selected = null; renderList(); $("#compose").style.display = "block"; $("#view").innerHTML = ""; };
 $("#cGo").onclick = async () => {
   if (inflight) inflight.abort();
-  const email = { id: "custom", from_name: $("#cFrom").value, from_email: "", brand: "", subject: $("#cSubject").value, body: $("#cBody").value };
-  $("#view").innerHTML = `<p class="empty">Triaging…</p>`;
-  const t = await fetch("/api/triage", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(email) }).then((x) => x.json());
-  render(email, t, null, false);
+  clearInterval(ticker);
+  const email = { id: "custom", from_name: $("#cFrom").value.trim(), from_email: "", brand: "", subject: $("#cSubject").value.trim(), body: $("#cBody").value };
+  if (!email.body.trim()) { $("#view").innerHTML = `<p class="empty">Paste the email body first.</p>`; return; }
+  const btn = $("#cGo"); btn.disabled = true; btn.textContent = "Triaging…";
+  const t0 = Date.now();
+  $("#view").innerHTML = `<div class="card"><p class="muted" id="wait">${esc(ENGINE)} is reading…</p></div>`;
+  ticker = setInterval(() => { const el = $("#wait"); if (el) el.textContent = `${ENGINE} is reading… ${Math.round((Date.now() - t0) / 1000)}s`; }, 500);
+  try {
+    const r = await fetch("/api/triage", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(email) });
+    const t = await r.json();
+    if (!r.ok || t.error) throw new Error(t.error || `HTTP ${r.status}`);
+    render(email, t, null, false);
+    $("#view").scrollIntoView({ behavior: "smooth" });
+  } catch (e) {
+    $("#view").innerHTML = `<div class="card"><p class="flag">Triage failed: ${esc(e.message)}</p></div>`;
+  } finally {
+    clearInterval(ticker); btn.disabled = false; btn.textContent = "Triage";
+  }
 };
 load();
 </script>
