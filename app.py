@@ -27,6 +27,8 @@ CACHE: dict[str, dict] = {}
 BACKEND = "auto"
 LOCK = threading.Lock()
 PROGRESS = {"done": 0, "total": 0, "running": False}
+INTERACTIVE = threading.Event()  # cleared while someone is waiting on a click
+INTERACTIVE.set()
 CACHE_FILE: Path | None = None
 
 
@@ -44,6 +46,7 @@ def warm_up(workers: int):
         return
 
     def one(e):
+        INTERACTIVE.wait()  # let clicked/pasted emails jump the queue
         t = triage(e, PROFILE, backend=BACKEND)
         with LOCK:
             if not t.get("warnings"):  # only keep real LLM results
@@ -103,16 +106,22 @@ class Handler(BaseHTTPRequestHandler):
             req = json.loads(self.rfile.read(n) or b"{}")
         except json.JSONDecodeError:
             return self._json({"error": "invalid json"}, 400)
-        if "id" in req:
+        if req.get("id") and req["id"] != "custom":
             email = next((e for e in EMAILS if e["id"] == req["id"]), None)
             if email is None:
                 return self._json({"error": "unknown id"}, 404)
         else:
             email = {"id": "custom", "from_name": req.get("from_name", ""), "from_email": "",
                      "brand": req.get("brand", ""), "subject": req.get("subject", ""), "body": req.get("body", "")}
+        if not (email.get("body") or "").strip():
+            return self._json({"error": "Paste the email body first."}, 400)
         if email["id"] in CACHE:
             return self._json(CACHE[email["id"]])
-        result = triage(email, PROFILE, backend=BACKEND)
+        INTERACTIVE.clear()  # pause the background inbox so this email goes first
+        try:
+            result = triage(email, PROFILE, backend=BACKEND)
+        finally:
+            INTERACTIVE.set()
         if email["id"] != "custom" and not result.get("warnings"):
             with LOCK:
                 CACHE[email["id"]] = result
